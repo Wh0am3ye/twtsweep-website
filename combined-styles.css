@@ -55,7 +55,6 @@
   --radius-sym: 12px;
   --shadow: 0 4px 10px rgba(0,0,0,0.25);
   --spacing: 20px;
-  --item-width: 33%;
 
   --star-size: 1.5rem;
   --star-color: var(--grey);
@@ -140,10 +139,6 @@ main {
     flex: unset;
   }
  
-  .booking-vert-container {
-    flex: unset;
-  }
-
 }
 
 @media (min-width: 1250px) {
@@ -156,7 +151,7 @@ main {
     align-self: stretch;
   }
 
-  .booking-vert-hero, .booking-vert-container {
+  .booking-vert-hero {
     flex: 1;
   }
 
@@ -183,10 +178,6 @@ p {
   margin-bottom: 15px;
   line-height: 1.6;
   text-wrap: balance;
-}
-
-.bold {
-  font-weight: 600;
 }
 
 a {
@@ -484,23 +475,6 @@ nav {
   color: var(--accent);
 }
 
-.privacy-policy {
-  scroll-margin-top: 120px;
-  padding-top: 20px;
-}
-
-.privacy-policy ul {
-  
-  list-style: disc;
-  margin: 10px 20px;
-}
-
-.privacy-policy li a {
-  text-decoration: underline;
-  margin-bottom: 10px;
-  line-height: 2;
-}
-
 /* =========================
 7. HERO
 ========================= */
@@ -584,12 +558,6 @@ use {
   left: 0;
   pointer-events: none;
 }
-
-#setmore-booking {
-  scroll-margin-top: 15vh;
-  width: 100%;
-}
-
 
 .visually-hidden {
   position: absolute;
@@ -1040,17 +1008,6 @@ footer {
 /* =========================
 11A. SERVICE AREA MAP 
 ========================= */
-.areas {
-  padding: var(--spacing);
-  margin: 20px auto;
-}
-
-.areas-list {
-  list-style: disclosure-closed;
-  text-align: left;
-  max-width: 400px;
-}
-
 .service-area {
   text-align: center;
 }
@@ -1066,28 +1023,6 @@ img.service-area-map {
   box-shadow: var(--shadow);
   margin: 0 auto;
   padding: var(--spacing) 0;
-}
-
-#map {
-  min-height: 400px;
-  height: 50vh;
-  border-radius: var(--radius-sym);
-  overflow: hidden;
-  box-shadow: var(--shadow);
-}
-
-.town-dot-only {
-  width: 8px;
-  height: 8px;
-  background: var(--accent-2);
-  border-radius: 50%;
-  box-shadow: 0 0 0 3px rgba(37,99,235,0.2);
-}
-
-.town-label {
-  font-size: 12px;
-  font-weight: 500;
-  white-space: nowrap;
 }
 
 @media (min-width: 901px) {
