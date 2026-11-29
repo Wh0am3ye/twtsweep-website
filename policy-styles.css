@@ -347,17 +347,39 @@ footer {
 }
 
 .footer-content {
-  display: flex;
-  justify-content: space-between;
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  gap: 1rem;
 }
 
 .footer-content p {
   margin: 0;
+  justify-self: end;
 }
 
 .social-links {
   display: flex;
   gap: var(--spacing);
+}
+
+.footer-policy-links {
+  display: flex;
+  align-items: center;
+  justify-self: center;
+  gap: 0.65rem;
+  justify-content: center;
+  padding: 0;
+  font-size: 75%;
+  white-space: nowrap;
+}
+
+.footer-policy-links a {
+  color: inherit;
+}
+
+.footer-policy-links a:hover {
+  color: var(--accent);
 }
 
 .social-links a svg {
@@ -374,6 +396,24 @@ footer {
 15. MEDIA QUERIES
 ========================= */
 @media (max-width: 768px) {
+  footer {
+    padding-inline: 1rem;
+  }
+
+  .footer-content {
+    grid-template-columns: 1fr auto;
+    gap: 0.5rem;
+  }
+
+  .social-links {
+    gap: 0.65rem;
+  }
+
+  .footer-policy-links {
+    grid-column: 1 / -1;
+    grid-row: 2;
+  }
+
   .menu {
     position: fixed;
     inset: 0;
