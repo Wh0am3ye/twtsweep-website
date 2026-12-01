@@ -383,6 +383,11 @@ nav ul,
   border-bottom: 4px solid var(--accent-3);
 }
 
+p.top-spacing {
+  margin-top: calc(var(--spacing)*2);
+
+}
+
 
 /* =========================
 6. HEADER / NAV
